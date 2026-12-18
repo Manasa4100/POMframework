@@ -1,0 +1,57 @@
+{
+   
+    "Supplier": [{
+        "SupplierName":"Raju",
+        "Address":"Hyd1",
+        "City":"Bandlaguda",
+        "Country":"India",
+        "ContactPerson":"Qedge",
+        "PhoneNumber":"87823873",
+        "Email":"test@gmail.com",
+        "MobileNumber":"987342672",
+        "Notes":"I am a supplier"
+    },
+
+    {
+"SupplierName":"Raju32",
+        "Address":"Hyd122",
+        "City":"Bandlaguda22",
+        "Country":"India",
+        "ContactPerson":"Qedge22",
+        "PhoneNumber":"878238723",
+        "Email":"test2@gmail.com",
+        "MobileNumber":"98734267223",
+        "Notes":"I am a supplier2"
+    }
+    ],
+
+
+    "Customer": [{
+        "CustomerName":"Raju7",
+        "Address":"Hyd17",
+        "City":"Bandlaguda7",
+        "Country":"India",
+        "ContactPerson":"Qedge7",
+        "PhoneNumber":"878238737",
+        "Email":"test7@gmail.com",
+        "MobileNumber":"9873426727",
+        "Notes":"I am a Customer1"
+    },
+
+    {
+"CustomerName":"Raju328",
+        "Address":"Hyd1228",
+        "City":"Bandlaguda228",
+        "Country":"India",
+        "ContactPerson":"Qedge228",
+        "PhoneNumber":"8782387238",
+        "Email":"test28@gmail.com",
+        "MobileNumber":"987342672238",
+        "Notes":"I am a Customer2"
+    }
+
+
+    ]
+
+}
+

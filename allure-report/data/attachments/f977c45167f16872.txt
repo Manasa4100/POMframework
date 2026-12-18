@@ -1,0 +1,5 @@
+customer row found in table : Customer-00000002386
+Entire customer row: 
+		
+Sale Now
+	Sales	Customer-00000002386	Raju7	Qedge7	878238737	9873426727	Rp 0.00

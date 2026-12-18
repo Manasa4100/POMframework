@@ -1,0 +1,23 @@
+Supplier row found in table : Supplier-00000003040
+Entire supplier row: 
+	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000003040
+	
+Tech4
+	
+John
+	
+43567893
+	
+43567893
+	
+Rp 0.00
+	
+No

@@ -1,0 +1,23 @@
+Supplier row found in table : Supplier-00000003029
+Entire supplier row: 
+	
+	
+Purchase Now
+	
+Purchases
+	
+Stock Items
+	
+Supplier-00000003029
+	
+Raju32
+	
+Qedge22
+	
+878238723
+	
+98734267223
+	
+Rp 0.00
+	
+No

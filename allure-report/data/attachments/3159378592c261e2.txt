@@ -1,0 +1,5 @@
+Supplier row found in table : Supplier-00000003026
+Entire supplier row: 
+		
+Purchase Now
+	Purchases	Stock Items	Supplier-00000003026	Rahul	QEdge	9876543210	533467	Rp 0.00	No

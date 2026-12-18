@@ -1,0 +1,5 @@
+Supplier row found in table : Supplier-00000003039
+Entire supplier row: 
+		
+Purchase Now
+	Purchases	Stock Items	Supplier-00000003039	Tech3	John	43567892	43567892	Rp 0.00	No

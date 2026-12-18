@@ -1,0 +1,19 @@
+customer row found in table : Customer-00000002393
+Entire customer row: 
+	
+	
+Sale Now
+	
+Sales
+	
+Customer-00000002393
+	
+InfoTech13
+	
+John
+	
+43567891
+	
+43567891
+	
+Rp 0.00
